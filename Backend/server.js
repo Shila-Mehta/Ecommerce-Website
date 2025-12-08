@@ -28,6 +28,12 @@ app.use(express.urlencoded({ extended: true }));
 app.use("/uploads", express.static("uploads"));
 
 
+app.get("/", (req, res) => {
+  res.send("Backend is running!");
+});
+
+
+
 // middlewares
 app.use("/api/signup",userRoutes);
 app.use("/api/messages",messageRoutes);
